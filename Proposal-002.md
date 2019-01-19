@@ -1,6 +1,6 @@
 # Proposal-002<br>关于工作量证明和token奖励对照表 Chart on proof-of-work and corresponding token incentive
 
-| *贡献<br>Contribution* | *奖励<br>Incentive* |
+| **贡献<br>Contribution** | **奖励<br>Incentive** |
 |-|-|
 | 参与“教链有话说”主题分享互动并书面发表自己的原创观点 | 1 小红花/期（不累计） |
 | 参与互动发表原创观点并得到分享老师点评 | 5 小红花/期（不累计） |
