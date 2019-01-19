@@ -47,8 +47,8 @@ The value proposition of the community token:
 1. Values sponsored by blockcoach.com: for example, as voucher/coupon for blockcoach.com's online lectures or offline workshops, enterprise consulting services, or exchange for other benefits, etc.
 2. Values to participate in the community governance: Citizen rights (proposal, legislation voting, supervising execution) require membership number and certificate. Weight of voting require token holding.
 
-以上。提议作为blockcoach社区白皮书草稿。
+以上。提议作为blockcoach社区白皮书草稿。本白皮书提案为001号提案，编号：Proposal-001。
 
-As above. Proposed as the draft of the community whitepaper.
+As above. Proposed as the draft of the community whitepaper. This whitepaper proposal draft is numbered as Proposal-001.
 
 -- by Evan, 2019.1.19
