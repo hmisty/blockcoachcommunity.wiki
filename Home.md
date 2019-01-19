@@ -21,5 +21,5 @@ Welcome to the blockcoachcommunity wiki!
 
 # 社区提案<br>Community Proposals
 
-* [Proposal-001：【白皮书】关于blockcoach.com和blockcoach社区 About blockcoach.com and blockcoach community](Proposal-001)
+* [Proposal-001：【白皮书（Whitepaper）】关于blockcoach.com和blockcoach社区 About blockcoach.com and blockcoach community](Proposal-001)
 * [Proposal-002：关于工作量证明和token奖励对照表 Chart on proof-of-work and corresponding token incentive](Proposal-002)
