@@ -1,4 +1,4 @@
-# Proposal-002<br>关于工作量证明和token奖励对照表<br>Chart on proof-of-work and corresponding token incentive
+# Proposal-002<br>关于token奖励方案<br>Chart on token incentive plan
 
 | **贡献<br>Contribution** | **奖励<br>Incentive** |
 |-|-|
