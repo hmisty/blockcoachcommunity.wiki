@@ -1,4 +1,4 @@
-# Proposal-001 【白皮书（Whitepaper）】<br>关于blockcoach.com和blockcoach社区<br>About blockcoach.com and blockcoach community
+# Proposal-001 【白皮书（Whitepaper）】<br>关于blockcoach社区<br>About blockcoach community
 
 blockcoach.com是由一家公司运营的区块链教育培训和企业服务品牌。官网是 http://blockcoach.com 。
 
