@@ -1,9 +1,9 @@
 欢迎访问blockcoach社区wiki！<br>
 Welcome to the blockcoachcommunity wiki!
 
-# 小红花排行榜<br>The Chart of Red Flowers
+# 贝壳排行榜<br>The Chart of Shell Awards
 
-| 会员编号<br>Membership Number | 小红花数量<br>Quantity of Red Flowers | 奖励记录<br>Reward history |
+| 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history |
 |-|-|-|
 | 20090104 | 5 | 2019/1/18 +5 |
 | 20090305 | 5 | 2019/1/18 +5 |
@@ -17,7 +17,7 @@ Welcome to the blockcoachcommunity wiki!
 
 # 历史分享和精彩互动<br>Historical Interactions
 
-* [2019/1/18 Friday: 瑞幸咖啡是星巴克挑战者还是下一个OFO？(Would Luckin coffee be next starbucks or next ofo?)](Day20190118)
+* [2019/1/18 Friday: 瑞幸咖啡和颠覆式创新 (Would Luckin coffee be next starbucks or next ofo?)](Day20190118)
 
 # 社区提案<br>Community Proposals
 
