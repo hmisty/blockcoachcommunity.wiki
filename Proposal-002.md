@@ -4,7 +4,7 @@
 |-|-|-|
 | 教链有话说<br>Blockcoach Talkshow | 参与主题分享的问答互动环节，思考并书面发表自己的原创观点（精选观点）<br>Share your own opinions and answers seriously in text to the question and get collected onto github wiki archive | 1 贝壳/期<br>(1 shell/event) |
 | ^ | 参与互动发表原创观点（精选观点）并得到讲师点评<br>Share your answer and get commented by the lecturer | 5 贝壳/期<br>(5 shells/event) |
-| ^ | 协助运营事务，包括主持、整理互动文字到github wiki<br>Facilitate operational stuffs, such as driving the process, summarizing answers<br> and opinions to github wiki<br> | 30 贝壳/期<br>(30 shells/event) |
+| ^ | 协助运营事务，包括主持、整理互动文字到github wiki<br>Facilitate operational stuffs, such as driving the process, summarizing answers and opinions to github wiki<br> | 30 贝壳/期<br>(30 shells/event) |
 | ^ | 作为讲师进行主题分享并与社区互动<br>As the lecturer, share a topic and interact with the community (1 quesiton : N answers) | 100 贝壳/期<br>(100 shells/event) |
 | ^ | （若有）作为邀请人成功邀请讲师<br>(Optional) Invite new lectures | 50 贝壳/期<br>(50 shells/event) |
 
