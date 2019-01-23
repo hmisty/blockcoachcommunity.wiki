@@ -43,7 +43,7 @@ Chinese above: left box: operated by a company. right box: line 1: blockcoach co
 | 10 | 500 | 2009.13元|
 | ... | 500 | 2009.13元封顶 |
 
-会员费每年续费，按照续费时点价格续费。可使用贝壳等值抵扣。
+会员费每年续费，按照续费时点价格续费。可使用贝壳等值抵扣。Membership qualifies for 1 year and can be sustained by recharging according to the timing price and Shell can be used for deduction.
 
 ## 一级动力分离阶段<br>First engine separation stage
 
