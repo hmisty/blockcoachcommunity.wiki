@@ -31,17 +31,17 @@ Chinese above: left box: operated by a company. right box: line 1: blockcoach co
 | **批次<br>Batch** | **数量<br>Quantity** | **会员费<br>Membership fee** |
 |-|-|-|
 | 创世<br>Genesis | 500 | 0元 |
-| 1 | 500 | 7.8元 |
-| 2 | 500 | 15.6元 |
-| 3 | 500 | 31.2元 |
-| 4 | 500 | 62.4元 |
-| 5 | 500 | 124.8元 |
-| 6 | 500 | 249.6元 |
-| 7 | 500 | 499.2元 |
-| 8 | 500 | 998.4元 |
-| 9 | 500 | 1996.8元 |
-| 10 | 500 | 2009.13元|
-| ... | 500 | 2009.13元封顶 |
+| 1 | 500 | 7.8元(RMB) |
+| 2 | 500 | 15.6元(RMB) |
+| 3 | 500 | 31.2元(RMB) |
+| 4 | 500 | 62.4元(RMB) |
+| 5 | 500 | 124.8元(RMB) |
+| 6 | 500 | 249.6元(RMB) |
+| 7 | 500 | 499.2元(RMB) |
+| 8 | 500 | 998.4元(RMB) |
+| 9 | 500 | 1996.8元(RMB) |
+| 10 | 500 | 2009.13元(RMB) |
+| ... | 500 | 2009.13元封顶(RMB ceiling) |
 
 会员费每年续费，按照续费时点价格续费。可使用贝壳等值抵扣。Membership qualifies for 1 year and can be sustained by recharging according to the timing price and Shell can be used for deduction.
 
