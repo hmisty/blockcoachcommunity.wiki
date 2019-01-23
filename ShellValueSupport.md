@@ -7,7 +7,7 @@
 ```
 +----------------+                                           +----------------+
 | blockcoach.com | -------- shell value support -----------> | blockcoach社区 |
-|     公司运营    | <------- product purchase -------------- |   社区运营      |
+|     公司运营    | <------- product purchase --------------  |   社区运营      |
 +----------------+                                           +----------------+
 ```
 Chinese above: left box: operated by a company. right box: line 1: blockcoach community; line 2: operated by community.
@@ -17,6 +17,7 @@ Chinese above: left box: operated by a company. right box: line 1: blockcoach co
 点火阶段（冷启动阶段）由blockcoach.com支持社区运营和支撑贝壳价值。提供的支撑如下：In cold start stage, community operation and shell value are supported by blockcoach.com as below:
 
 | **产品<br>Product** | **价值支撑<br>Value Support** |
+|-|-|
 | 教链有话说，每周二、五定时分享 & 运营支持<br>Blockcoach Talkshow, every Tue and Fri, lecture & operation | 会员费<br>Membership fee |
 | 教链精品课<br>Blockcoach Quality Lectures (online) | 等值兑换抵扣券<br>Voucher/Coupon |
 | 教链系列深度课程<br>Blockcoach Serial Courses (online) | 等值兑换抵扣券<br>Voucher/Coupon | 
@@ -28,6 +29,7 @@ Chinese above: left box: operated by a company. right box: line 1: blockcoach co
 点火阶段起于会员费=0的创世会员群，终止于会员费恢复2009.13元的第一个群，每满500人群会员费翻倍（封顶2009.13元，致敬中本聪启动比特币的日期2009/1/3），根据数学可计算出每500名会员的会员费门槛为如下等比数列：
 
 | **批次<br>Batch** | **数量<br>Quantity** | **会员费<br>Membership fee** |
+|-|-|-|
 | 创世<br>Genesis | 500 | 0元 |
 | 1 | 500 | 7.8元 |
 | 2 | 500 | 15.6元 |
