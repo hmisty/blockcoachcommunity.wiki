@@ -19,8 +19,8 @@ Chinese above: left box: operated by a company. right box: line 1: blockcoach co
 | **产品<br>Product** | **价值支撑<br>Value Support** |
 |-|-|
 | 教链有话说，每周二、五定时分享 & 运营支持<br>Blockcoach Talkshow, every Tue and Fri, lecture & operation | 会员年费<br>Annual membership fee |
-| 教链精品课<br>Blockcoach Quality Lectures (online) | 等值兑换抵扣券<br>Voucher/Coupon |
-| 教链系列深度课程<br>Blockcoach Serial Courses (online) | 等值兑换抵扣券<br>Voucher/Coupon | 
+| 教链精品课<br>Blockcoach quality lectures (online) | 等值兑换抵扣券<br>Voucher/Coupon |
+| 教链系列深度课程<br>Blockcoach serial courses (online) | 等值兑换抵扣券<br>Voucher/Coupon | 
 | 教链线下闭门会<br>Blockcoach invite-only meet-ups (offline) | 等值兑换门票<br>Ticket |
 | 教链线下高级培训班<br>Blockcoach advanced workshops (offline) | 等值抵扣课时费<br>Voucher/Coupon |
 
