@@ -3,7 +3,7 @@ Welcome to the blockcoachcommunity wiki!
 
 # 贝壳排行榜<br>The Chart of Shell Awards
 
-| 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history | 奖励记录<br>Reward history |
+| 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history |
 |-|-|-|
 | 20090103 | 200 | 2019/1/18 +100 | 2019/1/22 +100 |
 | 20090104 | 5 | 2019/1/18 +5 |
