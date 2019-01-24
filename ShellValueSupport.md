@@ -2,16 +2,6 @@
 
 贝壳的生态内价值：1 shell = 1 RMB。此价值支撑由blockcoach.com支持。Ecosystem value of shell: 1 shell = 1 RMB, supported by blockcoach.com
 
-## blockcoach.com和教链社区的关系<br>Relation between blockcoach.com and blockcoach community
-
-```
-+----------------+                                           +----------------+
-| blockcoach.com | -------- shell value support -----------> | blockcoach社区 |
-|     公司运营    | <------- product purchase --------------  |   社区运营      |
-+----------------+                                           +----------------+
-```
-Chinese above: left box: operated by a company. right box: line 1: blockcoach community; line 2: operated by community.
-
 ## 点火阶段<br>Cold start stage
 
 点火阶段（冷启动阶段）由blockcoach.com支持社区运营和支撑贝壳价值。提供的支撑如下：In cold start stage, community operation and shell value are supported by blockcoach.com as below:
@@ -24,7 +14,7 @@ Chinese above: left box: operated by a company. right box: line 1: blockcoach co
 | 教链线下闭门会<br>Blockcoach invite-only meet-ups (offline) | 等值兑换门票<br>Ticket |
 | 教链线下高级培训班<br>Blockcoach advanced workshops (offline) | 等值抵扣课时费<br>Voucher/Coupon |
 
-点火阶段贝壳的发行只有一种方式，就是根据社区成员的贡献（工作量证明，proof-of-work）进行奖励（按照激励规则Proposal-002）。blockcoach.com不具有超额增发的权利。In cold start stage, there is only 1 way to issue shell token that is by proof-of-work of community members (according to Proposal-002). blockcoach.com has NO RIGHT to high the issuance.
+点火阶段贝壳的发行只有一种方式，就是根据社区成员的贡献（工作量证明，proof-of-work）进行奖励（按照激励规则Proposal-002）。blockcoach.com不具有超额增发的特权。In cold start stage, there is only 1 way to issue shell token that is by proof-of-work of community members (according to Proposal-002). blockcoach.com has no privilege to high the issuance.
 
 点火阶段起于会员费=0的创世会员群，终止于会员费恢复2009.13元的第一个群，每满500人群会员费翻倍（封顶2009.13元，致敬中本聪启动比特币的日期2009/1/3），根据数学可计算出每500名会员的会员费门槛为如下等比数列：Cold start stage begins at Genesis member batch (fee = 0) and ends at the first batch of normal member batch with fee = 2009.13 RMB (Price is for paying respects to Satoshi starting Bitcoin main-net on 2009/1/3), hence according to math, we can calculate the geometric progression of the membership fees for each batch as below:
 
