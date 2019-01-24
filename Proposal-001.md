@@ -1,5 +1,16 @@
 # Proposal-001 【白皮书（Whitepaper）】<br>关于blockcoach社区<br>About blockcoach community
 
+
+## blockcoach.com和教链社区的关系<br>Relation between blockcoach.com and blockcoach community
+
+```
++----------------+                                           +----------------+
+| blockcoach.com | -------- shell value support -----------> | blockcoach社区 |
+|     公司运营    | <------- product purchase --------------  |   社区运营      |
++----------------+                                           +----------------+
+```
+Chinese above: left box: operated by a company. right box: line 1: blockcoach community; line 2: operated by community.
+
 blockcoach.com是由一家公司运营的区块链教育培训和企业服务品牌。官网是 http://blockcoach.com 。
 
 blockcoach.com is a brand of blockchain education and enterpise service, operated by a company. Official website: http://blockcoach.com.
