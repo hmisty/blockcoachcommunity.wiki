@@ -30,6 +30,7 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/1/18 Friday: 瑞幸咖啡和颠覆式创新 (Would Luckin coffee be next starbucks or next ofo?)](Day20190118)
 * [2019/1/22 Tuesday: 囚徒困境、纳什均衡以及区块链中的博弈论](Day20190122)
 * [2019/1/25 Friday: 张小龙和微信成功三字诀](Day20190125)
+* [2019/1/30 Wednesday: 比特币的价值、中本聪这样说（Day20190130）
 
 # 社区提案<br>Community Proposals
 
