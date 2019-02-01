@@ -31,6 +31,7 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/1/22 Tuesday: 囚徒困境、纳什均衡以及区块链中的博弈论](Day20190122)
 * [2019/1/25 Friday: 张小龙和微信成功三字诀](Day20190125)
 * [2019/1/30 Wednesday: 比特币的价值、中本聪这样说](Day20190130)
+* [2019/2/1 Friday: 美团外卖提高佣金合乎正义吗](Day20190101)
 
 # 社区提案<br>Community Proposals
 
