@@ -2,7 +2,9 @@
 Welcome to the blockcoachcommunity wiki!
 
 # 贝壳排行榜<br>The Chart of Shell Awards
+
 尚未发放：
+
 | 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history |
 |-|-|-|
 | 20090103 | 0 | -- |
@@ -31,6 +33,7 @@ Welcome to the blockcoachcommunity wiki!
 | 20090312 | 20 | 2019/2/1 +20 |
 
 第1批发放：
+
 | 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history |
 |-|-|-|
 | 20090103 | 800 | 2019/1/18 +100 , 2019/1/22 +100 , 2019/1/25 +100 ，2019/1/30 +100 ，2019/2/1 +100 ，2019/2/5 +100 ，2019/2/5 +50 ，2019/2/8 +100 ，2019/2/8 +50 |
