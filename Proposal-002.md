@@ -1,4 +1,16 @@
-# Proposal-002<br>关于token奖励方案<br>Chart on token incentive plan
+# 2号提案：贝壳奖励方案
+
+* 社区活动：教链有话说
+  * 进行一次分享（图文，或图+语音，10-15分钟为宜）：奖励100贝壳。
+  * 主持一次分享（包括提前一天确定主题，制作海报，分享当天开场和收尾，主持话题互动，记录精彩发言到wiki，登记本期贝壳奖励情况）：奖励50贝壳。
+  * 参与话题互动，认真发表观点，并入选精彩发言：奖励20贝壳。
+  * 成功邀请一名新会员加入社区：奖励20贝壳。
+
+# Proposal-002: Chart on token incentive plan
+
+* Community activity: Blockcoach talkshow
+  * Give a talk (pictures + texts or voices, 10-15 minutes better): 100 shells.
+
 
 贝壳生态内定价：1 shell = 1 rmb。此价值由blockcoach.com支持。Shell Value: 1 shell = 1 RMB, supported by blockcoach.com. See more: [关于贝壳的价值支撑(On support of Shell value)](ShellValueSupport)
 
