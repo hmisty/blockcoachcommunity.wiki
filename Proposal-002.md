@@ -14,7 +14,7 @@
   * Participate after-talk interactions, share own opinion seriously which is selected to wiki: 20 shells.
   * Invite a new member to community: 20 shells.
 
-Comments:
+## Comments:
 - 贝壳生态内定价：1 shell = 1 rmb。此价值由blockcoach.com支持。Shell Value: 1 shell = 1 RMB, supported by blockcoach.com. See more: [关于贝壳的价值支撑(On support of Shell value)](ShellValueSupport)
 - 关于外部讲师：先成为社区成员（邀请者得20贝壳），然后做分享（讲师得100贝壳）。About external speakers: to become community member first (inviter to get 20 shell awards), then give a talk (speaker to get 100 shell awards).
 - 根据2019/1/19社区投票，token名称由“小红花”改为“贝壳”。(Token name is changed to "Shell" from "Red Flower" due to community voting on 2019/1/19.)
