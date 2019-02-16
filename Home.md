@@ -56,6 +56,8 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/2/1 Friday: 美团外卖提高佣金合乎正义吗](Day20190201)
 * [2019/2/5 Tuesday: 大年初一拜大年兼谈社区上链](Day20190205)
 * [2019/2/8 Friday: 从刘谦换壶和流浪地球的设定看真与假的边界](Day20190208)
+* [2019/2/12 Tuesday: 以太坊和MetaMask的使用简介](Day20190212)
+* [2019/2/15 Friday: 网络效应和比特币](Day20190215)
 
 # 社区提案<br>Community Proposals
 
