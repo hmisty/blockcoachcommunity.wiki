@@ -63,3 +63,7 @@ Welcome to the blockcoachcommunity wiki!
 
 * [Proposal-001：【白皮书（Whitepaper）】关于blockcoach社区 About blockcoach community](Proposal-001)
 * [Proposal-002：关于token奖励方案 Chart on token incentive plan](Proposal-002)
+
+# 有用的链接<br>Useful links
+
+* Metamask离线安装包，官方下载地址：https://github.com/MetaMask/metamask-extension/releases
