@@ -32,7 +32,7 @@ Welcome to the blockcoachcommunity wiki!
 | 20090113 | 20 | 2019/2/1 +20 |
 | 20090312 | 20 | 2019/2/1 +20 |
 
-第3批待发放：
+第3批待发放（已链上完成，累计总发行量1390+2）：
 
 | 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history |
 |-|-|-|
