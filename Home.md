@@ -7,9 +7,10 @@ Welcome to the blockcoachcommunity wiki!
 
 | 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history |
 |-|-|-|
-| 20090103 | 100 | 2019/2/12 +100 |
-| 20090412 | 50 | 2019/2/12 +50 |
+| 20090103 | 200 | 2019/2/12 +100 ，2019/2/15 +100 |
+| 20090412 | 100 | 2019/2/12 +50 ，2019/2/15 +50 |
 | 20090113 | 20 | 2019/2/1 +20 |
+| 20090324 | 20 | 2019/2/15 +20 |
 
 尚未发放（并且尚未登记地址的）：
 
@@ -65,6 +66,7 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/2/8 Friday: 从刘谦换壶和流浪地球的设定看真与假的边界](Day20190208)
 * [2019/2/12 Tuesday: 以太坊和MetaMask的使用简介](Day20190212)
 * [2019/2/15 Friday: 网络效应和比特币](Day20190215)
+* [2019/2/19 Tuesday: 解局：摩根大通发的JPCOIN是什么](Day20190219)
 
 # 社区提案<br>Community Proposals
 
