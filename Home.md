@@ -3,7 +3,7 @@ Welcome to the blockcoachcommunity wiki!
 
 # 贝壳排行榜<br>The Chart of Shell Awards
 
-尚未发放：
+尚未发放（已登记地址的）：
 
 | 会员编号<br>Membership Number | 贝壳数量<br>Quantity of Shells | 奖励记录<br>Reward history |
 |-|-|-|
