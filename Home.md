@@ -70,6 +70,8 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/2/12 Tuesday: 以太坊和MetaMask的使用简介](Day20190212)
 * [2019/2/15 Friday: 网络效应和比特币](Day20190215)
 * [2019/2/19 Tuesday: 解局：摩根大通发的JPCOIN是什么](Day20190219)
+* [2019/2/22 Friday: 长尾理论、互联网和比特币](Day20190222)
+* [2019/2/26 Tuesday: 荣获诺奖的“耗散结构理论”和区块链自组织](Day20190226)
 
 # 社区提案<br>Community Proposals
 
