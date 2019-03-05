@@ -72,6 +72,8 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/2/19 Tuesday: 解局：摩根大通发的JPCOIN是什么](Day20190219)
 * [2019/2/22 Friday: 长尾理论、互联网和比特币](Day20190222)
 * [2019/2/26 Tuesday: 荣获诺奖的“耗散结构理论”和区块链自组织](Day20190226)
+* [2019/3/1 Friday: 闪电网络：历史、现在和未来](Day20190301)
+* [2019/3/5 Tuesday: Facebook挺进区块链：发币、上链和并购](Day20190305)
 
 # 社区提案<br>Community Proposals
 
