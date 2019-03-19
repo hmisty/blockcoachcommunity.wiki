@@ -75,6 +75,11 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/2/26 Tuesday: 荣获诺奖的“耗散结构理论”和区块链自组织](Day20190226)
 * [2019/3/1 Friday: 闪电网络：历史、现在和未来](Day20190301)
 * [2019/3/5 Tuesday: Facebook挺进区块链：发币、上链和并购](Day20190305)
+* [2019/3/8 Friday: 遗传学大牛George Church的星云基金链](Day20190308)
+* [2019/3/12 Tuesday: 拜占庭将军问题](Day20190312)
+* [2019/3/15 Friday: 精益创业与增长黑客中的四个匹配](Day20190315)
+* [2019/3/19 Tuesday: 什么是MVP（最小可用产品）](Day20190319)
+
 
 # 社区提案<br>Community Proposals
 
