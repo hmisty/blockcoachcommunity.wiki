@@ -79,7 +79,7 @@ Welcome to the blockcoachcommunity wiki!
 * [2019/3/12 Tuesday: 拜占庭将军问题](Day20190312)
 * [2019/3/15 Friday: 精益创业与增长黑客中的四个匹配](Day20190315)
 * [2019/3/19 Tuesday: 什么是MVP（最小可用产品）](Day20190319)
-* [2019/3/22 Friday: 商业模式画布导论(Day20190322)
+* [2019/3/22 Friday: 商业模式画布导论](Day20190322)
 * [2019/3/26 Tuesday: 说说去中心化](Day20190326)
 
 # 社区提案<br>Community Proposals
